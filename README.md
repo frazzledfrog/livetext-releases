@@ -18,7 +18,7 @@ or "signed" by a paid certificate. They don't mean anything is wrong with the fi
 ## Updates
 
 You don't need to do anything. When a new version is out, PowerPoint asks if you want to install it.
-You can also click **LiveText → Check for Updates** in PowerPoint.
+You can also click **LiveText → Check for App Updates** in PowerPoint.
 
 ## Uninstall
 
